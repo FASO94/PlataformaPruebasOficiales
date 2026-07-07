@@ -4,8 +4,8 @@ import json
 import re
 
 # 1. Configuración de conexión a Supabase
-SUPABASE_URL = "https://etobypmnmficcmrvkyvt.supabase.co"
-SUPABASE_KEY = "sb_publishable__ii_AVtoKya-47b7XCiNMw_fMwV85-l"
+SUPABASE_URL = st.secrets["SUPABASE_URL"]
+SUPABASE_KEY = st.secrets["SUPABASE_KEY"]
 supabase = create_client(SUPABASE_URL, SUPABASE_KEY)
 
 st.set_page_config(page_title="Educ.paes - Plataforma Interactiva", layout="centered")
